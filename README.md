@@ -1,8 +1,7 @@
 # 👋️ Hi, I'm zendix
 
 **C++ Developer • Python Developer • Linux Enthusiast**
-
-I enjoy solving problems through code and building tools that are both simple and effective. Currently focusing on growing into a reliable backend developer.
+I enjoy solving algorithmic problems in C++ and building tools that are both simple and effective. Currently focusing on competitive programming and algorithms, with backend development temporarily on hold.
 
 ### 📊 GitHub Stats
 
