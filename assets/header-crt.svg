@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">zendix — profile banner</title>
+  <desc id="desc">A cold monochrome Navi-style terminal pane with faint CRT scanlines and corner ticks. Header: [ SYS // NAVI-09 ] and [ LAYER: WIRED ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ &amp; python developer · linux enthusiast. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
+
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#9ab8c2" fill-opacity="0.04"/>
+    </pattern>
+    <clipPath id="win">
+      <rect x="8" y="8" width="1184" height="324" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <!-- window background + CRT scanlines -->
+    <rect x="8" y="8" width="1184" height="324" fill="#0d1117"/>
+    <rect x="8" y="8" width="1184" height="324" fill="url(#scan)"/>
+
+    <!-- registration ticks -->
+    <g fill="none" stroke="#6f7d82" stroke-width="1" stroke-opacity="0.5">
+      <path d="M 20 30 L 20 20 L 30 20"/>
+      <path d="M 1170 20 L 1180 20 L 1180 30"/>
+      <path d="M 20 310 L 20 320 L 30 320"/>
+      <path d="M 1170 320 L 1180 320 L 1180 310"/>
+    </g>
+
+    <!-- Navi system header -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#6f7d82" letter-spacing="1.2">
+      <rect x="52" y="23" width="6" height="6" fill="#9ab8c2"/>
+      <text x="68" y="36">[ SYS // NAVI-09 ]</text>
+      <rect x="996" y="23" width="6" height="6" fill="#9ab8c2"/>
+      <text x="1148" y="36" text-anchor="end">[ LAYER: WIRED ]</text>
+    </g>
+    <line x1="52" y1="50" x2="1148" y2="50" stroke="#262f36" stroke-width="1"/>
+
+    <!-- left: prompt + name + tagline -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <text x="52" y="80" font-size="21"><tspan fill="#d7dcd9" font-weight="600">zendix@arch</tspan><tspan fill="#6f7d82">:</tspan><tspan fill="#9ab8c2">~</tspan><tspan fill="#6f7d82"> ❯ </tspan><tspan fill="#d7dcd9">whoami</tspan></text>
+      <rect x="344" y="59" width="11" height="25" fill="#9ab8c2" fill-opacity="0.9">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5;0.52;0.98;1" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="50" y="190" font-size="108" font-weight="600" letter-spacing="-3" fill="#d7dcd9">zendix</text>
+
+      <!-- minimal alignment marks -->
+      <g stroke-width="1.4" stroke-opacity="0.85" fill="none">
+        <line x1="468" y1="94" x2="468" y2="122" stroke="#9ab8c2"/>
+        <line x1="454" y1="108" x2="482" y2="108" stroke="#9ab8c2"/>
+        <line x1="504" y1="145" x2="504" y2="159" stroke="#b6a9c9"/>
+        <line x1="497" y1="152" x2="511" y2="152" stroke="#b6a9c9"/>
+      </g>
+
+      <text x="54" y="240" font-size="24" fill="#6f7d82">c++ &amp; python developer · linux enthusiast</text>
+
+      <!-- quiet baseline ornament -->
+      <line x1="54" y1="292" x2="566" y2="292" stroke="#262f36" stroke-width="1"/>
+      <rect x="574" y="289" width="5" height="5" fill="#6f7d82"/>
+      <rect x="589" y="289" width="5" height="5" fill="#9ab8c2"/>
+      <rect x="604" y="289" width="5" height="5" fill="#6f7d82"/>
+    </g>
+
+    <!-- right: system panel (sharp card) -->
+    <rect x="744" y="50" width="410" height="232" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <text x="772" y="84" font-size="15.5" font-weight="600" letter-spacing="2.4" fill="#6f7d82">SYSTEM</text>
+      <rect x="1112" y="73" width="10" height="10" rx="1" fill="none" stroke="#6f7d82" stroke-width="1"/>
+      <rect x="1114" y="75" width="6" height="6" fill="#9ab8c2"/>
+      <line x1="772" y1="100" x2="1126" y2="100" stroke="#262f36" stroke-width="1"/>
+
+      <g font-size="18.5">
+        <rect x="770" y="124" width="5" height="5" fill="#9ab8c2"/>
+        <text x="786" y="132"><tspan fill="#6f7d82">os</tspan><tspan fill="#d7dcd9" x="868">arch linux</tspan></text>
+
+        <rect x="770" y="156" width="5" height="5" fill="#9ab8c2"/>
+        <text x="786" y="164"><tspan fill="#6f7d82">wm</tspan><tspan fill="#d7dcd9" x="868">niri</tspan></text>
+
+        <rect x="770" y="188" width="5" height="5" fill="#9ab8c2"/>
+        <text x="786" y="196"><tspan fill="#6f7d82">editor</tspan><tspan fill="#d7dcd9" x="868">neovim</tspan></text>
+
+        <rect x="770" y="220" width="5" height="5" fill="#9ab8c2"/>
+        <text x="786" y="228"><tspan fill="#6f7d82">shell</tspan><tspan fill="#d7dcd9" x="868">bash</tspan></text>
+
+        <rect x="770" y="252" width="5" height="5" fill="#9ab8c2"/>
+        <text x="786" y="260"><tspan fill="#6f7d82">focus</tspan><tspan fill="#d7dcd9" x="868">competitive programming</tspan></text>
+      </g>
+    </g>
+
+    <!-- neovim-flavoured statusline -->
+    <line x1="8" y1="292" x2="1192" y2="292" stroke="#262f36" stroke-width="1"/>
+    <rect x="8" y="292" width="1184" height="40" fill="#11161a"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15.5">
+      <rect x="52" y="299" width="86" height="26" rx="2" fill="#9ab8c2" fill-opacity="0.08" stroke="#9ab8c2" stroke-width="1"/>
+      <text x="64" y="318" fill="#9ab8c2" font-weight="600" letter-spacing="1.2">NORMAL</text>
+      <text x="150" y="318" fill="#6f7d82">~/zendix</text>
+      <text x="1148" y="318" fill="#6f7d82" text-anchor="end">arch linux · niri · neovim</text>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="1184" height="324" rx="3" fill="none" stroke="#262f36" stroke-width="1"/>
+</svg>
