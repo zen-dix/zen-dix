@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc" xml:space="preserve">
-  <title id="title">zendix — profile banner</title>
-  <desc id="desc">A cold blue-monochrome retro terminal pane with CRT scanlines, soft screen glow, vignette, corner ticks and a slow light sweep. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ &amp; python developer · linux enthusiast. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
+  <title id="title">zendix · profile banner</title>
+  <desc id="desc">A cold blue-monochrome retro terminal pane with subtle CRT scanlines, soft screen glow, vignette, corner ticks and a slow light sweep. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ &amp; python developer · linux enthusiast. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
 
   <defs>
     <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#9fb8d9" fill-opacity="0.085"/>
+      <rect width="4" height="1" fill="#9fb8d9" fill-opacity="0.07"/>
     </pattern>
     <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#9fb8d9" stop-opacity="0"/>
@@ -31,24 +31,6 @@
       <stop offset="0.55" stop-color="#d7dde8"/>
       <stop offset="1" stop-color="#9fb8d9"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9fb8d9" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#c3d3ef" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#9fb8d9" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c3d3ef" stop-opacity="0"/>
-      <stop offset="0.3" stop-color="#c3d3ef" stop-opacity="0.28"/>
-      <stop offset="0.7" stop-color="#9fb8d9" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#9fb8d9" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
-      <rect x="1" y="1" width="1" height="1" fill="#9fb8d9" fill-opacity="0.16"/>
-    </pattern>
-    <pattern id="ruler" width="8" height="20" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="3" height="1" fill="#9fb8d9" fill-opacity="0.45"/>
-      <rect x="0" y="10" width="6" height="1" fill="#9fb8d9" fill-opacity="0.3"/>
-    </pattern>
     <clipPath id="win">
       <rect x="8" y="8" width="1184" height="324" rx="3"/>
     </clipPath>
@@ -59,28 +41,14 @@
     <rect x="8" y="8" width="1184" height="324" fill="#0d1117"/>
     <rect x="8" y="8" width="1184" height="324" fill="url(#bloomA)"/>
     <rect x="8" y="8" width="1184" height="324" fill="url(#bloomB)"/>
-    <rect x="8" y="8" width="1184" height="324" fill="url(#dots)"/>
-
-    <!-- bezel ruler ticks -->
-    <g opacity="0.65">
-      <rect x="15" y="70" width="8" height="228" fill="url(#ruler)"/>
-      <rect x="1185" y="70" width="8" height="228" fill="url(#ruler)" transform="translate(2370 0) scale(-1 1)"/>
-    </g>
 
     <!-- slow CRT refresh sweep -->
     <rect x="-300" y="8" width="300" height="324" fill="url(#sweep)">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="1500 0" dur="9s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- travelling scan beam -->
-    <rect x="8" y="8" width="1184" height="2" fill="url(#beam)" opacity="0.6">
-      <animate attributeName="y" from="8" to="330" dur="7.5s" repeatCount="indefinite"/>
-    </rect>
-    <!-- glass sheen along the top edge -->
-    <rect x="14" y="9" width="1172" height="1.5" fill="url(#sheen)"/>
-
     <!-- registration ticks -->
-    <g fill="none" stroke="#9fb8d9" stroke-width="1" stroke-opacity="0.55">
+    <g fill="none" stroke="#9fb8d9" stroke-width="1" stroke-opacity="0.4">
       <path d="M 20 30 L 20 20 L 30 20"/>
       <path d="M 1170 20 L 1180 20 L 1180 30"/>
       <path d="M 20 310 L 20 320 L 30 320"/>
@@ -103,7 +71,6 @@
         <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5;0.52;0.98;1" dur="1.5s" repeatCount="indefinite"/>
       </rect>
 
-      <text x="50" y="194" font-size="116" font-weight="600" letter-spacing="-3" fill="#9fb8d9" fill-opacity="0.22">zendix</text>
       <text x="46" y="194" font-size="116" font-weight="600" letter-spacing="-3" fill="url(#ink)">zendix</text>
 
       <!-- minimal alignment marks, gently pulsing -->
@@ -113,22 +80,14 @@
           <line x1="492" y1="98" x2="492" y2="126" stroke="#9fb8d9"/>
           <line x1="478" y1="112" x2="506" y2="112" stroke="#9fb8d9"/>
         </g>
-        <line x1="528" y1="151" x2="528" y2="165" stroke="#b1abcf" stroke-opacity="0.9"/>
-        <line x1="521" y1="158" x2="535" y2="158" stroke="#b1abcf" stroke-opacity="0.9"/>
       </g>
 
       <text x="50" y="244" font-size="26" fill="#7786a4">c++ &amp; python developer · linux enthusiast</text>
 
-      <!-- quiet baseline ornament -->
-      <line x1="50" y1="292" x2="566" y2="292" stroke="#26314a" stroke-width="1"/>
-      <rect x="574" y="289" width="5" height="5" fill="#7786a4"/>
-      <rect x="589" y="289" width="5" height="5" fill="#9fb8d9"/>
-      <rect x="604" y="289" width="5" height="5" fill="#7786a4"/>
     </g>
 
     <!-- right: system panel (sharp card) -->
     <rect x="726" y="50" width="428" height="232" rx="3" fill="#101728" stroke="#26314a" stroke-width="1"/>
-    <line x1="750" y1="50.5" x2="830" y2="50.5" stroke="#9fb8d9" stroke-opacity="0.55" stroke-width="1"/>
 
     <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
       <text x="750" y="83" font-size="16.5" font-weight="600" letter-spacing="2.4" fill="#9fb8d9">SYSTEM</text>
@@ -165,17 +124,13 @@
       <text x="63" y="318" fill="#9fb8d9" font-weight="600" letter-spacing="1.2">NORMAL</text>
       <text x="156" y="318" fill="#7786a4">~/zendix</text>
       <text x="1148" y="318" fill="#7786a4" text-anchor="end">arch linux · niri · neovim</text>
-      <rect x="1160" y="305" width="5" height="5" fill="#9fb8d9">
-        <animate attributeName="opacity" values="1;1;0.25;0.25;1" keyTimes="0;0.6;0.62;0.96;1" dur="3.2s" repeatCount="indefinite"/>
-      </rect>
     </g>
 
-    <!-- CRT scanline overlay + vignette + inner screen frame -->
+    <!-- CRT scanline overlay + vignette -->
     <rect x="8" y="8" width="1184" height="324" fill="url(#scan)" opacity="0.9">
       <animate attributeName="opacity" values="0.85;1;0.85" dur="6s" repeatCount="indefinite"/>
     </rect>
     <rect x="8" y="8" width="1184" height="324" fill="url(#vignette)"/>
-    <rect x="14" y="14" width="1172" height="312" rx="1" fill="none" stroke="#9fb8d9" stroke-opacity="0.11" stroke-width="1"/>
   </g>
 
   <rect x="8" y="8" width="1184" height="324" rx="3" fill="none" stroke="#26314a" stroke-width="1"/>
