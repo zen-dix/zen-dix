@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-dark.svg" width="100%" alt="Dark minimal terminal window: zendix — c++ & python developer · linux enthusiast. System panel: os arch linux, wm niri, editor neovim, shell bash, focus competitive programming.">
+  <img src="assets/header.svg" width="100%" alt="Dark minimal terminal window: zendix — c++ & python developer · linux enthusiast. System panel: os arch linux, wm niri, editor neovim, shell bash, focus competitive programming.">
 </div>
 
 i write c++ and python — mostly algorithms and small tools that just work.  
@@ -15,7 +15,7 @@ right now i'm deep into competitive programming; backend development is on pause
 ## `~/toolbox`
 
 <div align="center">
-  <img src="assets/stack-dark.svg" width="100%" alt="Toolbox. 01 daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. 02 learning: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram.">
+  <img src="assets/toolbox.svg" width="100%" alt="Toolbox. 01 daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. 02 learning: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram.">
 </div>
 
 ## `~/contact`
