@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">zendix — profile banner (mobile)</title>
+  <desc id="desc">A cold blue-monochrome retro terminal pane with CRT scanlines, soft screen glow, vignette, corner ticks and a slow light sweep. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ &amp; python developer · linux enthusiast. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
+
+  <defs>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#9fb8d9" fill-opacity="0.055"/>
+    </pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9fb8d9" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#9fb8d9" stop-opacity="0.025"/>
+      <stop offset="0.5" stop-color="#9fb8d9" stop-opacity="0.12"/>
+      <stop offset="0.58" stop-color="#9fb8d9" stop-opacity="0.025"/>
+      <stop offset="1" stop-color="#9fb8d9" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="bloomA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 20) rotate(25) scale(360 240)">
+      <stop offset="0" stop-color="#6078cc" stop-opacity="0.21"/>
+      <stop offset="1" stop-color="#6078cc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 540) rotate(-150) scale(360 240)">
+      <stop offset="0" stop-color="#9184d4" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#9184d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0.55" stop-color="#03050f" stop-opacity="0"/>
+      <stop offset="0.85" stop-color="#03050f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#03050f" stop-opacity="0.5"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9edf5"/>
+      <stop offset="0.55" stop-color="#d7dde8"/>
+      <stop offset="1" stop-color="#9fb8d9"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9fb8d9" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#c3d3ef" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#9fb8d9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c3d3ef" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#c3d3ef" stop-opacity="0.28"/>
+      <stop offset="0.7" stop-color="#9fb8d9" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#9fb8d9" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="win">
+      <rect x="6" y="6" width="628" height="548" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect x="6" y="6" width="628" height="548" fill="#0d1117"/>
+    <rect x="6" y="6" width="628" height="548" fill="url(#bloomA)"/>
+    <rect x="6" y="6" width="628" height="548" fill="url(#bloomB)"/>
+
+    <!-- slow CRT refresh sweep -->
+    <rect x="-220" y="6" width="220" height="548" fill="url(#sweep)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="860 0" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- travelling scan beam -->
+    <rect x="6" y="6" width="628" height="2" fill="url(#beam)" opacity="0.6">
+      <animate attributeName="y" from="6" to="552" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- glass sheen along the top edge -->
+    <rect x="12" y="7" width="616" height="1.5" fill="url(#sheen)"/>
+
+    <!-- registration ticks -->
+    <g fill="none" stroke="#9fb8d9" stroke-width="1" stroke-opacity="0.55">
+      <path d="M 18 28 L 18 18 L 28 18"/>
+      <path d="M 612 18 L 622 18 L 622 28"/>
+      <path d="M 18 534 L 18 544 L 28 544"/>
+      <path d="M 612 544 L 622 544 L 622 534"/>
+    </g>
+
+    <!-- system header -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18" fill="#7786a4" letter-spacing="1.2">
+      <rect x="28" y="21" width="8" height="8" fill="#9fb8d9"/>
+      <text x="48" y="37">[ SYS // TTY-09 ]</text>
+      <rect x="398" y="21" width="8" height="8" fill="#b1abcf"/>
+      <text x="612" y="37" text-anchor="end">[ LINK: LOCAL ]</text>
+    </g>
+    <line x1="28" y1="52" x2="612" y2="52" stroke="#26314a" stroke-width="1"/>
+
+    <!-- prompt + name + tagline -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <text x="28" y="92" font-size="24"><tspan fill="#d7dde8" font-weight="600">zendix@arch</tspan><tspan fill="#7786a4">:</tspan><tspan fill="#9fb8d9">~</tspan><tspan fill="#7786a4"> ❯ </tspan><tspan fill="#d7dde8">whoami</tspan></text>
+      <rect x="354" y="68" width="12" height="27" fill="#9fb8d9" fill-opacity="0.95">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5;0.52;0.98;1" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="24" y="210" font-size="104" font-weight="600" letter-spacing="-3" fill="url(#ink)">zendix</text>
+
+      <g stroke-width="1.5" fill="none">
+        <g opacity="0.85">
+          <animate attributeName="opacity" values="0.55;0.95;0.55" dur="5s" repeatCount="indefinite"/>
+          <line x1="430" y1="112" x2="430" y2="138" stroke="#9fb8d9"/>
+          <line x1="417" y1="125" x2="443" y2="125" stroke="#9fb8d9"/>
+        </g>
+        <line x1="468" y1="165" x2="468" y2="179" stroke="#b1abcf" stroke-opacity="0.9"/>
+        <line x1="461" y1="172" x2="475" y2="172" stroke="#b1abcf" stroke-opacity="0.9"/>
+      </g>
+
+      <text x="28" y="260" font-size="22" fill="#7786a4">c++ &amp; python developer · linux enthusiast</text>
+    </g>
+
+    <!-- system panel -->
+    <rect x="28" y="276" width="584" height="228" rx="3" fill="#101728" stroke="#26314a" stroke-width="1"/>
+    <line x1="48" y1="276.5" x2="120" y2="276.5" stroke="#9fb8d9" stroke-opacity="0.55" stroke-width="1"/>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <text x="48" y="305" font-size="19" font-weight="600" letter-spacing="2.2" fill="#9fb8d9">SYSTEM</text>
+      <rect x="580" y="295" width="12" height="12" rx="1" fill="none" stroke="#9fb8d9" stroke-width="1"/>
+      <rect x="582" y="297" width="8" height="8" fill="#9fb8d9"/>
+      <line x1="48" y1="319" x2="592" y2="319" stroke="#26314a" stroke-width="1"/>
+
+      <rect x="40" y="463" width="560" height="32" rx="1" fill="#9fb8d9" fill-opacity="0.07"/>
+
+      <g font-size="21">
+        <rect x="48" y="337" width="6" height="6" fill="#9fb8d9"/>
+        <text x="68" y="347"><tspan fill="#7786a4">os</tspan><tspan fill="#d7dde8" x="170">arch linux</tspan></text>
+
+        <rect x="48" y="370" width="6" height="6" fill="#9fb8d9"/>
+        <text x="68" y="380"><tspan fill="#7786a4">wm</tspan><tspan fill="#d7dde8" x="170">niri</tspan></text>
+
+        <rect x="48" y="403" width="6" height="6" fill="#9fb8d9"/>
+        <text x="68" y="413"><tspan fill="#7786a4">editor</tspan><tspan fill="#d7dde8" x="170">neovim</tspan></text>
+
+        <rect x="48" y="436" width="6" height="6" fill="#9fb8d9"/>
+        <text x="68" y="446"><tspan fill="#7786a4">shell</tspan><tspan fill="#d7dde8" x="170">bash</tspan></text>
+
+        <rect x="48" y="469" width="6" height="6" fill="#b1abcf"/>
+        <text x="68" y="479"><tspan fill="#9fb8d9">focus</tspan><tspan fill="#d7dde8" x="170">competitive programming</tspan></text>
+      </g>
+    </g>
+
+    <!-- statusline -->
+    <line x1="6" y1="512" x2="634" y2="512" stroke="#26314a" stroke-width="1"/>
+    <rect x="6" y="512" width="628" height="42" fill="#101728"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="18">
+      <rect x="28" y="519" width="100" height="28" rx="2" fill="#9fb8d9" fill-opacity="0.12" stroke="#9fb8d9" stroke-width="1"/>
+      <text x="41" y="539" fill="#9fb8d9" font-weight="600" letter-spacing="1.2">NORMAL</text>
+      <text x="148" y="539" fill="#7786a4">~/zendix</text>
+      <text x="612" y="539" fill="#7786a4" text-anchor="end">arch linux · niri · neovim</text>
+    </g>
+
+    <!-- CRT scanline overlay + vignette + inner screen frame -->
+    <rect x="6" y="6" width="628" height="548" fill="url(#scan)" opacity="0.9">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="6" y="6" width="628" height="548" fill="url(#vignette)"/>
+    <rect x="12" y="12" width="616" height="536" rx="1" fill="none" stroke="#9fb8d9" stroke-opacity="0.11" stroke-width="1"/>
+  </g>
+
+  <rect x="6" y="6" width="628" height="548" rx="3" fill="none" stroke="#26314a" stroke-width="1"/>
+</svg>
