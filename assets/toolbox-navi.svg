@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 208" width="1200" height="208" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">zendix — toolbox</title>
+  <desc id="desc">A cold monochrome Navi-style terminal pane with faint CRT scanlines, listing tools. daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. learning: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram. Bottom statusline with a tiny pixel penguin.</desc>
+
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#9ab8c2" fill-opacity="0.035"/>
+    </pattern>
+    <clipPath id="win">
+      <rect x="8" y="8" width="1184" height="192" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <!-- window background + CRT scanlines -->
+    <rect x="8" y="8" width="1184" height="192" fill="#0d1117"/>
+    <rect x="8" y="8" width="1184" height="192" fill="url(#scan)"/>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <!-- daily -->
+      <text x="50" y="54" font-size="14"><tspan fill="#9ab8c2">01</tspan><tspan fill="#6f7d82"> / daily</tspan></text>
+      <rect x="176.0" y="30" width="87.5" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="188.0" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="200.0" y="51.5" font-size="14" fill="#d7dcd9">python</text>
+      <rect x="272.5" y="30" width="62.2" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="284.5" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="296.5" y="51.5" font-size="14" fill="#d7dcd9">c++</text>
+      <rect x="343.7" y="30" width="121.2" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="355.7" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="367.7" y="51.5" font-size="14" fill="#d7dcd9">arch linux</text>
+      <rect x="473.9" y="30" width="70.7" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="485.9" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="497.9" y="51.5" font-size="14" fill="#d7dcd9">niri</text>
+      <rect x="553.6" y="30" width="87.5" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="565.6" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="577.6" y="51.5" font-size="14" fill="#d7dcd9">neovim</text>
+      <rect x="650.1" y="30" width="62.2" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="662.1" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="674.1" y="51.5" font-size="14" fill="#d7dcd9">git</text>
+      <rect x="721.3" y="30" width="70.7" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="733.3" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="745.3" y="51.5" font-size="14" fill="#d7dcd9">bash</text>
+      <rect x="801.0" y="30" width="87.5" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="813.0" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="825.0" y="51.5" font-size="14" fill="#d7dcd9">sqlite</text>
+      <rect x="897.5" y="30" width="104.4" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="909.5" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="921.5" y="51.5" font-size="14" fill="#d7dcd9">obsidian</text>
+      <rect x="1010.8" y="30" width="87.5" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="1022.8" y="45" width="4" height="4" fill="#9ab8c2"/>
+      <text x="1034.8" y="51.5" font-size="14" fill="#d7dcd9">github</text>
+
+      <!-- learning -->
+      <text x="50" y="108" font-size="14"><tspan fill="#9ab8c2">02</tspan><tspan fill="#6f7d82"> / learning</tspan></text>
+      <rect x="176.0" y="84" width="95.9" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="188.0" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="200.0" y="105.5" font-size="14" fill="#d7dcd9">fastapi</text>
+      <rect x="280.9" y="84" width="79.1" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="292.9" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="304.9" y="105.5" font-size="14" fill="#d7dcd9">flask</text>
+      <rect x="369.1" y="84" width="104.4" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="381.1" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="393.1" y="105.5" font-size="14" fill="#d7dcd9">postgres</text>
+      <rect x="482.5" y="84" width="87.5" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="494.5" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="506.5" y="105.5" font-size="14" fill="#d7dcd9">docker</text>
+      <rect x="579.1" y="84" width="79.1" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="591.1" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="603.1" y="105.5" font-size="14" fill="#d7dcd9">nginx</text>
+      <rect x="667.3" y="84" width="53.8" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="679.3" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="691.3" y="105.5" font-size="14" fill="#d7dcd9">go</text>
+      <rect x="730.2" y="84" width="70.7" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="742.2" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="754.2" y="105.5" font-size="14" fill="#d7dcd9">rust</text>
+      <rect x="809.9" y="84" width="62.2" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="821.9" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="833.9" y="105.5" font-size="14" fill="#d7dcd9">lua</text>
+      <rect x="881.2" y="84" width="95.9" height="34" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+      <rect x="893.2" y="99" width="4" height="4" fill="#9ab8c2"/>
+      <text x="905.2" y="105.5" font-size="14" fill="#d7dcd9">aiogram</text>
+    </g>
+
+    <!-- neovim-flavoured statusline + tiny pixel penguin -->
+    <line x1="8" y1="142" x2="1192" y2="142" stroke="#262f36" stroke-width="1"/>
+    <rect x="8" y="142" width="1184" height="58" fill="#11161a"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13">
+      <rect x="50" y="160" width="66" height="22" rx="2" fill="#9ab8c2" fill-opacity="0.08" stroke="#9ab8c2" stroke-width="1"/>
+      <text x="62" y="175" fill="#9ab8c2" font-weight="600" letter-spacing="1">NORMAL</text>
+      <text x="130" y="175" fill="#6f7d82">~/toolbox</text>
+      <text x="1098" y="175" fill="#6f7d82" text-anchor="end">utf-8 · unix</text>
+    </g>
+
+    <!-- pixel penguin, strictly monochrome -->
+    <g>
+      <rect x="1116.00" y="158.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="158.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="158.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="158.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="158.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="160.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="160.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="160.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="160.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="160.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1128.50" y="160.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1128.50" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1131.00" y="162.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="164.60" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="164.60" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="164.60" width="2.50" height="2.50" fill="#0d1117"/>
+      <rect x="1121.00" y="164.60" width="2.50" height="2.50" fill="#0d1117"/>
+      <rect x="1123.50" y="164.60" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="164.60" width="2.50" height="2.50" fill="#0d1117"/>
+      <rect x="1128.50" y="164.60" width="2.50" height="2.50" fill="#0d1117"/>
+      <rect x="1131.00" y="164.60" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1128.50" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1131.00" y="166.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="169.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="169.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="169.00" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1121.00" y="169.00" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1123.50" y="169.00" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1126.00" y="169.00" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1128.50" y="169.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1131.00" y="169.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="171.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="171.20" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1118.50" y="171.20" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1121.00" y="171.20" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1123.50" y="171.20" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1126.00" y="171.20" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1128.50" y="171.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1111.00" y="173.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1116.00" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1118.50" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1121.00" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1123.50" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1126.00" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1128.50" y="173.40" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1131.00" y="173.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1111.00" y="175.60" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1116.00" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1118.50" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1121.00" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1123.50" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1126.00" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1128.50" y="175.60" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1131.00" y="175.60" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="177.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="177.80" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1118.50" y="177.80" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1121.00" y="177.80" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1123.50" y="177.80" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1126.00" y="177.80" width="2.50" height="2.50" fill="#d7dcd9"/>
+      <rect x="1128.50" y="177.80" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1128.50" y="180.00" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1113.50" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1116.00" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1118.50" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1128.50" y="182.20" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1111.00" y="184.40" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1113.50" y="184.40" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1116.00" y="184.40" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1118.50" y="184.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1121.00" y="184.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1123.50" y="184.40" width="2.50" height="2.50" fill="#6f7d82"/>
+      <rect x="1126.00" y="184.40" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1128.50" y="184.40" width="2.50" height="2.50" fill="#9ab8c2"/>
+      <rect x="1131.00" y="184.40" width="2.50" height="2.50" fill="#9ab8c2"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="1184" height="192" rx="3" fill="none" stroke="#262f36" stroke-width="1"/>
+</svg>

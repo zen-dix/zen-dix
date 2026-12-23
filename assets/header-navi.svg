@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">zendix — profile banner</title>
+  <desc id="desc">A cold monochrome Navi-style terminal pane with faint CRT scanlines. Header: [ SYS // NAVI-09 ] and [ LAYER: WIRED ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ &amp; python developer · linux enthusiast. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
+
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#9ab8c2" fill-opacity="0.035"/>
+    </pattern>
+    <clipPath id="win">
+      <rect x="8" y="8" width="1184" height="324" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <!-- window background + CRT scanlines -->
+    <rect x="8" y="8" width="1184" height="324" fill="#0d1117"/>
+    <rect x="8" y="8" width="1184" height="324" fill="url(#scan)"/>
+
+    <!-- Navi system header -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#6f7d82" letter-spacing="1.2">
+      <rect x="52" y="22" width="5" height="5" fill="#9ab8c2"/>
+      <text x="66" y="32">[ SYS // NAVI-09 ]</text>
+      <rect x="1010" y="22" width="5" height="5" fill="#9ab8c2"/>
+      <text x="1148" y="32" text-anchor="end">[ LAYER: WIRED ]</text>
+    </g>
+    <line x1="52" y1="46" x2="1148" y2="46" stroke="#262f36" stroke-width="1"/>
+
+    <!-- left: prompt + name + tagline -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <text x="52" y="70" font-size="17"><tspan fill="#d7dcd9" font-weight="600">zendix@arch</tspan><tspan fill="#6f7d82">:</tspan><tspan fill="#9ab8c2">~</tspan><tspan fill="#6f7d82"> ❯ </tspan><tspan fill="#d7dcd9">whoami</tspan></text>
+      <rect x="284" y="54" width="9" height="20" fill="#9ab8c2" fill-opacity="0.9">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5;0.52;0.98;1" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="50" y="180" font-size="96" font-weight="600" letter-spacing="-3" fill="#d7dcd9">zendix</text>
+
+      <!-- minimal alignment marks -->
+      <g stroke-width="1.2" stroke-opacity="0.85">
+        <line x1="424" y1="98" x2="424" y2="118" stroke="#9ab8c2"/>
+        <line x1="414" y1="108" x2="434" y2="108" stroke="#9ab8c2"/>
+        <line x1="456" y1="142" x2="456" y2="152" stroke="#b6a9c9"/>
+        <line x1="451" y1="147" x2="461" y2="147" stroke="#b6a9c9"/>
+      </g>
+
+      <text x="54" y="228" font-size="20" fill="#6f7d82">c++ &amp; python developer · linux enthusiast</text>
+
+      <!-- quiet baseline ornament -->
+      <line x1="54" y1="292" x2="566" y2="292" stroke="#262f36" stroke-width="1"/>
+      <rect x="574" y="290" width="4" height="4" fill="#6f7d82"/>
+      <rect x="586" y="290" width="4" height="4" fill="#9ab8c2"/>
+      <rect x="598" y="290" width="4" height="4" fill="#6f7d82"/>
+    </g>
+
+    <!-- right: system panel (sharp card) -->
+    <rect x="750" y="56" width="398" height="214" rx="3" fill="#11161a" stroke="#262f36" stroke-width="1"/>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+      <text x="776" y="88" font-size="13" font-weight="600" letter-spacing="2.2" fill="#6f7d82">SYSTEM</text>
+      <rect x="1114" y="79" width="8" height="8" rx="1" fill="none" stroke="#6f7d82" stroke-width="1"/>
+      <rect x="1116" y="81" width="4" height="4" fill="#9ab8c2"/>
+      <line x1="776" y1="102" x2="1122" y2="102" stroke="#262f36" stroke-width="1"/>
+
+      <g font-size="15.5">
+        <rect x="779" y="123" width="4" height="4" fill="#9ab8c2"/>
+        <text x="796" y="130"><tspan fill="#6f7d82">os</tspan><tspan fill="#d7dcd9" x="882">arch linux</tspan></text>
+
+        <rect x="779" y="150" width="4" height="4" fill="#9ab8c2"/>
+        <text x="796" y="157"><tspan fill="#6f7d82">wm</tspan><tspan fill="#d7dcd9" x="882">niri</tspan></text>
+
+        <rect x="779" y="177" width="4" height="4" fill="#9ab8c2"/>
+        <text x="796" y="184"><tspan fill="#6f7d82">editor</tspan><tspan fill="#d7dcd9" x="882">neovim</tspan></text>
+
+        <rect x="779" y="204" width="4" height="4" fill="#9ab8c2"/>
+        <text x="796" y="211"><tspan fill="#6f7d82">shell</tspan><tspan fill="#d7dcd9" x="882">bash</tspan></text>
+
+        <rect x="779" y="231" width="4" height="4" fill="#9ab8c2"/>
+        <text x="796" y="238"><tspan fill="#6f7d82">focus</tspan><tspan fill="#d7dcd9" x="882">competitive programming</tspan></text>
+      </g>
+    </g>
+
+    <!-- neovim-flavoured statusline -->
+    <line x1="8" y1="292" x2="1192" y2="292" stroke="#262f36" stroke-width="1"/>
+    <rect x="8" y="292" width="1184" height="40" fill="#11161a"/>
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13">
+      <rect x="52" y="300" width="66" height="22" rx="2" fill="#9ab8c2" fill-opacity="0.08" stroke="#9ab8c2" stroke-width="1"/>
+      <text x="64" y="315" fill="#9ab8c2" font-weight="600" letter-spacing="1">NORMAL</text>
+      <text x="132" y="315" fill="#6f7d82">~/zendix</text>
+      <text x="1148" y="315" fill="#6f7d82" text-anchor="end">arch linux · niri · neovim</text>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="1184" height="324" rx="3" fill="none" stroke="#262f36" stroke-width="1"/>
+</svg>
