@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-labelledby="title desc" xml:space="preserve">
   <title id="title">zendix · toolbox</title>
-  <desc id="desc">A cold blue-monochrome retro terminal pane with CRT scanlines, soft screen glow, vignette, corner ticks, a slow light sweep and a small blinking pixel penguin. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. learning: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram. Bottom statusline: NORMAL, ~/toolbox, utf-8 · unix.</desc>
+  <desc id="desc">A cold blue-monochrome retro terminal pane with CRT scanlines, soft screen glow, vignette, corner ticks, a slow light sweep and a small blinking pixel penguin. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. plans: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram. Bottom statusline: NORMAL, ~/toolbox, utf-8 · unix.</desc>
 
   <defs>
     <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
@@ -90,7 +90,7 @@
       <rect x="1061.5" y="84.5" width="5" height="5" fill="#9fb8d9"/>
       <text x="1071.0" y="93" font-size="17" fill="#d7dde8">github</text>
 
-      <text x="44" y="151" font-size="17"><tspan fill="#9fb8d9">02</tspan><tspan fill="#7786a4"> / learning</tspan></text>
+      <text x="44" y="151" font-size="17"><tspan fill="#9fb8d9">02</tspan><tspan fill="#7786a4"> / plans</tspan></text>
       <rect x="190.0" y="122" width="103.4" height="46" rx="3" fill="#101728" stroke="#26314a" stroke-width="1"/>
       <rect x="200.5" y="142.5" width="5" height="5" fill="#9fb8d9"/>
       <text x="210.0" y="151" font-size="17" fill="#d7dde8">fastapi</text>

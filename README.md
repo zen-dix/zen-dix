@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/header-minimal-mobile.svg">
-    <img src="assets/header-minimal.svg" width="100%" alt="Dark blue-monochrome CRT terminal banner: zendix, c++ & python developer · linux enthusiast. System panel: os arch linux, wm niri, editor neovim, shell bash, focus competitive programming.">
+    <source media="(max-width: 640px)" srcset="assets/header-clean-mobile.svg">
+    <img src="assets/header-clean.svg" width="100%" alt="Dark blue-monochrome CRT terminal banner: zendix, c++ · python developer · linux user. System panel: os arch linux, wm niri, editor neovim, shell bash, focus competitive programming.">
   </picture>
 </div>
 
@@ -19,8 +19,8 @@ right now i'm deep into competitive programming; backend development is on pause
 
 <div align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/toolbox-minimal-mobile.svg">
-    <img src="assets/toolbox-minimal.svg" width="100%" alt="Toolbox. 01 daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. 02 learning: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram.">
+    <source media="(max-width: 640px)" srcset="assets/toolbox-clean-mobile.svg">
+    <img src="assets/toolbox-clean.svg" width="100%" alt="Toolbox. 01 daily: python, c++, arch linux, niri, neovim, git, bash, sqlite, obsidian, github. 02 plans: fastapi, flask, postgres, docker, nginx, go, rust, lua, aiogram.">
   </picture>
 </div>
 
@@ -28,6 +28,6 @@ right now i'm deep into competitive programming; backend development is on pause
 
 <div align="center">
 
-say hi &nbsp;·&nbsp; [<img src="assets/icon-telegram.svg" width="22" height="22" align="middle" alt=""> telegram](https://t.me/zendix) &nbsp;·&nbsp; [<img src="assets/icon-gmail.svg" width="22" height="22" align="middle" alt=""> gmail](mailto:zendix.dev@gmail.com)
+[<img src="assets/icon-telegram.svg" width="22" height="22" align="middle" alt=""> telegram](https://t.me/zendix) &nbsp;·&nbsp; [<img src="assets/icon-gmail.svg" width="22" height="22" align="middle" alt=""> gmail](mailto:zendix.dev@gmail.com)
 
 </div>

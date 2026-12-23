@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc" xml:space="preserve">
   <title id="title">zendix · profile banner</title>
-  <desc id="desc">A cold blue-monochrome retro terminal pane with subtle CRT scanlines, soft screen glow, vignette, corner ticks and a slow light sweep. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ &amp; python developer · linux enthusiast. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
+  <desc id="desc">A cold blue-monochrome retro terminal pane with subtle CRT scanlines, soft screen glow, vignette, corner ticks and a slow light sweep. Header: [ SYS // TTY-09 ] and [ LINK: LOCAL ]. Prompt: zendix@arch ~ ❯ whoami. Name zendix, tagline: c++ · python developer · linux user. System panel: OS arch linux, WM niri, editor neovim, shell bash, focus competitive programming. Bottom statusline: NORMAL, ~/zendix, arch linux · niri · neovim.</desc>
 
   <defs>
     <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
@@ -82,7 +82,7 @@
         </g>
       </g>
 
-      <text x="50" y="244" font-size="26" fill="#7786a4">c++ &amp; python developer · linux enthusiast</text>
+      <text x="50" y="244" font-size="26" fill="#7786a4">c++ · python developer · linux user</text>
 
     </g>
 
